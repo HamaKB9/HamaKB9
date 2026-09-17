@@ -8,8 +8,7 @@
 ### 🌊 About Me
 
 Hey! I’m Mohamed Amine Hammami, currently diving deep into mathematics at Université Côte d’Azur, Nice.
-
-- 🎯 **Aiming for Quantitative Finance**  
+  
 - 🧑‍💻 Passionate about Python, learning C++, and fascinated by the magic of ML & AI  
 - 🍣 Former bartender & sushi chef (yes, I can code and roll sushi!)  
 - 💡 Love turning mathematical ideas into real-world solutions  
@@ -40,7 +39,6 @@ Hey! I’m Mohamed Amine Hammami, currently diving deep into mathematics at Univ
 
 ### 🎯 Goals
 
-- Break into quantitative finance & contribute to the field
 - Combine ML/AI with mathematical modeling for real-world impact
 - Keep learning, building, and sharing!
 
